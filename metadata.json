@@ -1,0 +1,6 @@
+{
+  "name": "Vibrant Pulse",
+  "description": "Interactive goal tracker, creative milestone manager, and streak analytics dashboard built with the Vibrant Palette theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
